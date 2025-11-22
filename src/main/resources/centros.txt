@@ -1,0 +1,10 @@
+AquaChile;Quellon-IslaTranquil;1780.4
+Cermaq Chile;Puyuhuapi-CanalJacaf;1955.7
+MultiExport Foods;Calbuco-Isla Huar;1205.9
+Los Fiordos;PuertoCisnes-CanalPuyuhuapi;2108.3
+Mowi Chile;Chonchi-Cucao;1620.5
+Salmones Camanchaca;Ancud-BahíaLinao;1435.2
+Australis Seafoods;Aysen-CanalMoraleda;1875.8
+Trusal;PuertoMontt-Huelmo;1100.6
+Yadran;Dalcahue-Queilen;950.3
+Salmones Blumar;Quellon-Mechuque;1365.9
